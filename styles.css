@@ -1,0 +1,146 @@
+/* ==== Global ==== */
+body {
+  background: radial-gradient(circle at top, #000, #111);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  text-align: center;
+}
+
+.hidden {
+  display: block;
+}
+
+/* ==== Header ==== */
+header {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.image-frame {
+  position: relative;
+  width: 110px;
+  height: 110px;
+}
+
+.image-frame img {
+  width: 100%;
+  border-radius: 50%;
+  border: 2px solid #00e5ff;
+  z-index: 2;
+}
+
+.glow-circle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.3) 0%, transparent 70%);
+  animation: glow 2s infinite alternate;
+  z-index: 1;
+}
+
+@keyframes glow {
+  from { transform: scale(1); opacity: 0.8; }
+  to { transform: scale(1.3); opacity: 0.1; }
+}
+
+/* ==== Panel ==== */
+.panel {
+  background: rgba(255, 255, 255, 0.05);
+  margin: 20px;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+}
+
+h2 {
+  color: #00e5ff;
+  margin-bottom: 15px;
+}
+
+/* ==== Upload ==== */
+.upload-label {
+  display: block;
+  background: #1a1a1a;
+  border: 1px dashed #00e5ff;
+  color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px auto;
+  width: 90%;
+  cursor: pointer;
+}
+
+.upload-label input {
+  display: none;
+}
+
+.highlight {
+  color: #00e5ff;
+}
+
+/* ==== Dropdowns ==== */
+.select-group {
+  margin: 15px auto;
+  width: 80%;
+  text-align: left;
+}
+
+.select-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #ccc;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #111;
+  color: #fff;
+  font-size: 1em;
+  text-align: center;
+  box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+/* ==== Button ==== */
+#download-btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #00e5ff;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#download-btn:disabled {
+  background: #444;
+  color: #999;
+  cursor: not-allowed;
+}
+
+#download-btn:hover:enabled {
+  background: #00ffff;
+  transform: scale(1.05);
+}
+
+/* ==== Footer ==== */
+footer {
+  margin-top: 30px;
+  color: #888;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: #00e5ff;
+  text-decoration: none;
+}
